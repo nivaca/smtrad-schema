@@ -1,1 +1,4 @@
 .DS_Store
+
+# py-schematron caches
+out/*.harvested.sch
